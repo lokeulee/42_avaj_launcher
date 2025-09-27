@@ -1,0 +1,31 @@
+package com.ft.avaj.utils;
+
+import java.util.Random;
+
+public class WeatherProvider {
+
+    private static WeatherProvider instance;
+    private String[] weather;
+
+    WeatherProvider(){
+        Weather[] enums = Weather.values();
+        weather = new String[enums.length];
+
+        for (int i = 0; i < enums.length; i++) {
+            weather[i] = enums[i].name();
+        }
+    }
+
+    public static WeatherProvider getInstance() { 
+        if (instance == null) {
+            instance = new WeatherProvider();
+        }
+        return instance;
+    }
+
+    public String getCurrentWeather(Coordinates p_coordinates)
+    {
+        Random random = new Random();
+        return weather[random.nextInt(weather.length)];
+    }
+}
