@@ -1,0 +1,49 @@
+package com.ft.avaj;
+
+import java.io.File;
+import java.io.FileNotFoundException;
+import java.util.Scanner;
+
+import com.ft.avaj.utils.Parser;
+import com.ft.avaj.utils.WeatherTower; 
+
+public class Main {
+    public static void main(String[] args) {
+        if (args.length == 0) {
+            System.out.println("Please provide a valid file path");
+            return;
+        }
+
+        String filePath = args[0];
+        File inputFile = new File(filePath);
+
+        try (Scanner scanner = new Scanner(inputFile)) {
+            int runTimes = Integer.parseInt(scanner.nextLine());
+
+            if (runTimes <= 0) {
+                System.out.println("Invalid run times in file.");
+                return;
+            }
+
+            WeatherTower tower = new WeatherTower();
+            Parser parser = new Parser();
+
+            while (scanner.hasNextLine()) {
+                String data = scanner.nextLine();
+                parser.parse(data, tower);
+              
+            }
+
+            for (int i = 0; i < runTimes; i++) {
+                tower.changeWeather();
+            }
+
+        } catch (FileNotFoundException e) {
+            System.out.println("File not found: " + e.getMessage());
+        } catch (NumberFormatException e) {
+            System.out.println("Error parsing the number of simulation runs or aircraft data: " + e.getMessage());
+        } catch (Exception e) {
+            System.out.println("An unexpected error occurred: " + e.getMessage());
+        }
+    }
+}

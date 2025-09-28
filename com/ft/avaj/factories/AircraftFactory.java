@@ -1,21 +1,15 @@
 package com.ft.avaj.factories;
 
-
-import java.util.HashMap;
-import java.util.Map;
-import java.util.Random;
-import java.util.function.BiFunction;
-
+import com.ft.avaj.flyables.Baloon;
+import com.ft.avaj.flyables.Helicopter;
+import com.ft.avaj.flyables.Jetplane;
 import com.ft.avaj.utils.Coordinates;
 import com.ft.avaj.utils.Flyable;
 
 public class AircraftFactory {
 
     private static AircraftFactory instance;
-
-    private AircraftFactory() {}
-    private static final Random randomNumber = new Random();
-    private static final Map<String, BiFunction<Integer, String, Flyable>> aircraftMap = new HashMap<>();
+    private long id;
 
     public static AircraftFactory getInstance() { 
         if (instance == null) {
@@ -25,14 +19,26 @@ public class AircraftFactory {
     }
 
     public Flyable newAircraft(String p_type, String p_name, Coordinates p_coordinates) {
-        BiFunction<Integer, String, Flyable> aircraftConstructor = aircraftMap.get(p_type.toLowerCase());
-
-        if (aircraftConstructor != null) {
-            int randomInt = randomNumber.nextInt();
-            return aircraftConstructor.apply(randomInt, p_name);
-        } else {
-            return null;
+        id++;
+        
+        switch (p_type){
+            case "Helicopter":
+            {
+                return new Helicopter(id, p_name, p_coordinates);
+            }   
+            case "Jetplane":
+            {
+                return new Jetplane(id, p_name, p_coordinates);
+            }
+            case "Baloon":
+            {
+                return new Baloon(id, p_name, p_coordinates);
+            }
+            default:{
+                System.out.println("Invalid Aircraft");
+            }
         }
+        return null;
     }
 
 }
