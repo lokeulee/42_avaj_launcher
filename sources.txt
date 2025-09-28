@@ -1,0 +1,13 @@
+com/ft/avaj/utils/Coordinates.java
+com/ft/avaj/utils/Parser.java
+com/ft/avaj/flyables/Baloon.java
+com/ft/avaj/flyables/Helicopter.java
+com/ft/avaj/flyables/Jetplane.java
+com/ft/avaj/flyables/Aircraft.java
+com/ft/avaj/flyables/Flyable.java
+com/ft/avaj/flyables/AircraftFactory.java
+com/ft/avaj/Main.java
+com/ft/avaj/weathers/WeatherProvider.java
+com/ft/avaj/weathers/WeatherEnum.java
+com/ft/avaj/towers/Tower.java
+com/ft/avaj/towers/WeatherTower.java

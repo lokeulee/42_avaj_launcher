@@ -1,24 +1,24 @@
-SRC_DIR = src
-BIN_DIR = bin
-SRC_FILES = $(shell find $(SRC_DIR) -type f -name "*.java")
-CLASS_FILES = $(SRC_FILES:$(SRC_DIR)/%.java=$(BIN_DIR)/%.class)
-JAVAC = javac
-JAVA = java
-JFLAGS = -g
-MAIN_CLASS = com.ft.avaj.Main
+SRC = com/ft/avaj
 
-all: compile
+CLASS = out
 
-compile: $(CLASS_FILES)
+INPUT_FILE = scenario.txt
 
-$(BIN_DIR)/%.class: $(SRC_DIR)/%.java
-	@mkdir -p $(BIN_DIR)/$(dir $@)
-	$(JAVAC) $(JFLAGS) -d $(BIN_DIR) $<
+MAIN = com/ft/avaj/Main
 
-run: compile
-	$(JAVA) -cp $(BIN_DIR) $(MAIN_CLASS) scenario.txt
+all: compile run
+
+compile:
+	mkdir -p $(CLASS)
+	find $(SRC) -name "*.java" > sources.txt
+	javac @sources.txt -d $(CLASS)
+
+run:
+	java -cp $(CLASS) $(MAIN) $(INPUT_FILE)
 
 clean:
-	rm -rf $(BIN_DIR)
+	rm -rf $(CLASS)
+	rm simulation.txt
+	rm sources.txt
 
-.PHONY: all compile run clean
+re: clean compile run
