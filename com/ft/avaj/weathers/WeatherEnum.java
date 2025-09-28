@@ -1,6 +1,6 @@
 package com.ft.avaj.weathers;
 
-public enum Weather {
+public enum WeatherEnum {
     RAIN,
     SUN,
     SNOW,

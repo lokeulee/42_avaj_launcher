@@ -1,7 +1,7 @@
 package com.ft.avaj.flyables;
 
 import com.ft.avaj.utils.Coordinates;
-import com.ft.avaj.weathers.Weather;
+import com.ft.avaj.weathers.WeatherEnum;
 import com.ft.avaj.weathers.WeatherProvider;
 
 public class Jetplane extends Aircraft{
@@ -15,9 +15,9 @@ public class Jetplane extends Aircraft{
 
         String currentWeatherString = provider.getCurrentWeather(this.coordinates);
     
-        Weather currentWeather;
+        WeatherEnum currentWeather;
         try {
-            currentWeather = Weather.valueOf(currentWeatherString);
+            currentWeather = WeatherEnum.valueOf(currentWeatherString);
         } catch (IllegalArgumentException e) {
             System.out.println("Unknown weather condition: " + currentWeatherString);
             return;

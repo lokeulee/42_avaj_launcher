@@ -10,7 +10,7 @@ public class WeatherProvider {
     private String[] weather;
 
     WeatherProvider(){
-        Weather[] enums = Weather.values();
+        WeatherEnum[] enums = WeatherEnum.values();
         weather = new String[enums.length];
 
         for (int i = 0; i < enums.length; i++) {
