@@ -4,8 +4,8 @@ import java.io.File;
 import java.io.FileNotFoundException;
 import java.util.Scanner;
 
-import com.ft.avaj.utils.Parser;
-import com.ft.avaj.utils.WeatherTower; 
+import com.ft.avaj.towers.WeatherTower;
+import com.ft.avaj.utils.Parser; 
 
 public class Main {
     public static void main(String[] args) {

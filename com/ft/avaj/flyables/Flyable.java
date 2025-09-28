@@ -1,4 +1,6 @@
-package com.ft.avaj.utils;
+package com.ft.avaj.flyables;
+
+import com.ft.avaj.towers.WeatherTower;
 
 public abstract class Flyable  {
 

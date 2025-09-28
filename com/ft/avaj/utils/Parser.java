@@ -1,6 +1,7 @@
 package com.ft.avaj.utils;
 
-import com.ft.avaj.factories.AircraftFactory;
+import com.ft.avaj.flyables.AircraftFactory;
+import com.ft.avaj.towers.WeatherTower;
 public class Parser {
 
     public void parse(String data, WeatherTower tower) {

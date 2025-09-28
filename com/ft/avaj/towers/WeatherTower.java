@@ -1,4 +1,7 @@
-package com.ft.avaj.utils;
+package com.ft.avaj.towers;
+
+import com.ft.avaj.utils.Coordinates;
+import com.ft.avaj.weathers.WeatherProvider;
 
 public class WeatherTower extends Tower {
 

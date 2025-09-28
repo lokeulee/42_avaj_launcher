@@ -1,6 +1,8 @@
-package com.ft.avaj.utils;
+package com.ft.avaj.towers;
 
 import java.util.List;
+
+import com.ft.avaj.flyables.Flyable;
 
 public class Tower {
     

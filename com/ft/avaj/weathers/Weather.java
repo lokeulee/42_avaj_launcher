@@ -1,4 +1,4 @@
-package com.ft.avaj.utils;
+package com.ft.avaj.weathers;
 
 public enum Weather {
     RAIN,

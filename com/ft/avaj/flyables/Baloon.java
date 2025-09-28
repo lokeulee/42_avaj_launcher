@@ -1,8 +1,8 @@
 package com.ft.avaj.flyables;
 
 import com.ft.avaj.utils.Coordinates;
-import com.ft.avaj.utils.Weather;
-import com.ft.avaj.utils.WeatherProvider;
+import com.ft.avaj.weathers.Weather;
+import com.ft.avaj.weathers.WeatherProvider;
 
 public class Baloon extends Aircraft{
 

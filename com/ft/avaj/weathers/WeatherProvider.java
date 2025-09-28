@@ -1,6 +1,8 @@
-package com.ft.avaj.utils;
+package com.ft.avaj.weathers;
 
 import java.util.Random;
+
+import com.ft.avaj.utils.Coordinates;
 
 public class WeatherProvider {
 

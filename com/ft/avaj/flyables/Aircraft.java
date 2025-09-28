@@ -1,7 +1,6 @@
 package com.ft.avaj.flyables;
 
 import com.ft.avaj.utils.Coordinates;
-import com.ft.avaj.utils.Flyable;
 
 public class Aircraft extends Flyable{
     protected long id;

@@ -1,10 +1,6 @@
-package com.ft.avaj.factories;
+package com.ft.avaj.flyables;
 
-import com.ft.avaj.flyables.Baloon;
-import com.ft.avaj.flyables.Helicopter;
-import com.ft.avaj.flyables.Jetplane;
 import com.ft.avaj.utils.Coordinates;
-import com.ft.avaj.utils.Flyable;
 
 public class AircraftFactory {
 
