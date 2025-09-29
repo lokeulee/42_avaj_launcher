@@ -53,15 +53,18 @@ public class Helicopter extends Aircraft{
                 System.out.println("Unknown weather condition.");
                 return;
         }
+
+        if ((this.coordinates.getHeight() + heightChange) < 0){
+            weatherTower.unregister(this);
+            System.out.printf("%s#%s(%d) landing.\n", type, name, id);
+        }
     
-        // Create new coordinates with the adjusted values
         Coordinates newCords = Coordinates.newCoordinates(
             this.coordinates.getLongitude() + longitudeChange,
             this.coordinates.getLatitude(),
             this.coordinates.getHeight() + heightChange
         );
     
-        // Update the coordinates of the helicopter
         this.coordinates = newCords;
     }
 }   

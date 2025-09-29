@@ -4,12 +4,12 @@ import com.ft.avaj.towers.WeatherTower;
 
 public abstract class Flyable  {
 
-    protected WeatherTower WeatherTower;
+    protected WeatherTower weatherTower;
 
     public abstract void updateconditions();
     public void registerTower(WeatherTower p_tower){
-        this.WeatherTower = p_tower;
-        this.WeatherTower.register(this);
+        this.weatherTower = p_tower;
+        this.weatherTower.register(this);
     };
 
 }

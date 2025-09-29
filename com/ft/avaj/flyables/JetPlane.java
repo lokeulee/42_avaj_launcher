@@ -53,6 +53,11 @@ public class JetPlane extends Aircraft{
                 System.out.println("Unknown weather condition.");
                 return;
         }
+
+        if ((this.coordinates.getHeight() + heightChange) < 0){
+            weatherTower.unregister(this);
+            System.out.printf("%s#%s(%d) landing.\n", type, name, id);
+        }
     
         Coordinates newCords = Coordinates.newCoordinates(
             this.coordinates.getLongitude(),
@@ -61,8 +66,5 @@ public class JetPlane extends Aircraft{
         );
     
         this.coordinates = newCords;
-        // System.out.println("Updated coordinates - Longitude: " + this.coordinates.getLongitude() +
-        //                    ", Latitude: " + this.coordinates.getLatitude() +
-        //                    ", Height: " + this.coordinates.getHeight());
     }
 } 

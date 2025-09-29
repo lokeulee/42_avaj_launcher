@@ -46,13 +46,19 @@ public class Baloon extends Aircraft{
     
             case SNOW:
                 heightChange = -15;
-                System.out.printf("%s#%s(%d) WHY ON FUCKS IS IT SNOWING? WE ARE IN MALAYSIA AREN'T WE?\n", type, name, id);
+                System.out.printf("%s#%s(%d) WHY ON FUCKS IS IT SNOWING IN MALAYSIA?\n", type, name, id);
                 break;
     
             default:
                 System.out.println("Unknown weather condition.");
                 return;
         }
+
+        if ((this.coordinates.getHeight() + heightChange) < 0){
+            weatherTower.unregister(this);
+            System.out.printf("%s#%s(%d) landing.\n", type, name, id);
+        }
+    
     
         Coordinates newCords = Coordinates.newCoordinates(
             this.coordinates.getLongitude() + longitudeChange,
@@ -61,8 +67,5 @@ public class Baloon extends Aircraft{
         );
     
         this.coordinates = newCords;
-        // System.out.println("Updated coordinates - Longitude: " + this.coordinates.getLongitude() +
-        //                    ", Latitude: " + this.coordinates.getLatitude() +
-        //                    ", Height: " + this.coordinates.getHeight());
     }
 }
