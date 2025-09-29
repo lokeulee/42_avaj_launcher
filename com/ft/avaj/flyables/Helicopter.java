@@ -63,10 +63,5 @@ public class Helicopter extends Aircraft{
     
         // Update the coordinates of the helicopter
         this.coordinates = newCords;
-    
-        // Output the updated coordinates
-        System.out.println("Updated coordinates - Longitude: " + this.coordinates.getLongitude() +
-                           ", Latitude: " + this.coordinates.getLatitude() +
-                           ", Height: " + this.coordinates.getHeight());
     }
 }   

@@ -15,7 +15,6 @@ public class Main {
             return;
         }
 
-        System.out.println("Opening file");
         String filePath = args[0];
         File inputFile = new File(filePath);
 
@@ -39,7 +38,6 @@ public class Main {
             for (int i = 0; i < runTimes; ++i) {
                 System.out.printf("Simulator %d\n", i);
                 tower.changeWeather();
-                return ;
             }
 
         } catch (FileNotFoundException e) {

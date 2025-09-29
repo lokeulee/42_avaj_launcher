@@ -12,7 +12,6 @@ public class WeatherTower extends Tower {
     };
 
     public void changeWeather(){
-        System.out.println("ChangeWeather WeatherTower");
         this.conditionChanged();
     };
     

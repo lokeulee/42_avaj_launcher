@@ -1,6 +1,7 @@
 package com.ft.avaj.utils;
 
 import com.ft.avaj.flyables.AircraftFactory;
+import com.ft.avaj.flyables.Flyable;
 import com.ft.avaj.towers.WeatherTower;
 public class Parser {
 
@@ -28,6 +29,7 @@ public class Parser {
         );
             
         AircraftFactory aircraftFactory = AircraftFactory.getInstance();
-        aircraftFactory.newAircraft(type, name, newCords);
+        Flyable newFlyable = aircraftFactory.newAircraft(type, name, newCords);
+        tower.register(newFlyable);
     }
 }

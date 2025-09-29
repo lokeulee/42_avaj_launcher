@@ -61,8 +61,8 @@ public class JetPlane extends Aircraft{
         );
     
         this.coordinates = newCords;
-        System.out.println("Updated coordinates - Longitude: " + this.coordinates.getLongitude() +
-                           ", Latitude: " + this.coordinates.getLatitude() +
-                           ", Height: " + this.coordinates.getHeight());
+        // System.out.println("Updated coordinates - Longitude: " + this.coordinates.getLongitude() +
+        //                    ", Latitude: " + this.coordinates.getLatitude() +
+        //                    ", Height: " + this.coordinates.getHeight());
     }
 } 
