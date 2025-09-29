@@ -9,11 +9,13 @@ import com.ft.avaj.utils.Parser;
 
 public class Main {
     public static void main(String[] args) {
+        System.out.println("Running Simulation");
         if (args.length == 0) {
             System.out.println("Please provide a valid file path");
             return;
         }
 
+        System.out.println("Opening file");
         String filePath = args[0];
         File inputFile = new File(filePath);
 
@@ -34,8 +36,10 @@ public class Main {
               
             }
 
-            for (int i = 0; i < runTimes; i++) {
+            for (int i = 0; i < runTimes; ++i) {
+                System.out.printf("Simulator %d\n", i);
                 tower.changeWeather();
+                return ;
             }
 
         } catch (FileNotFoundException e) {

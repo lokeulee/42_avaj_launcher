@@ -4,10 +4,10 @@ import com.ft.avaj.utils.Coordinates;
 import com.ft.avaj.weathers.WeatherEnum;
 import com.ft.avaj.weathers.WeatherProvider;
 
-public class Jetplane extends Aircraft{
+public class JetPlane extends Aircraft{
 
     private WeatherProvider provider = WeatherProvider.getInstance();
-    public Jetplane(long p_id, String p_name, Coordinates p_coordinates){
+    public JetPlane(long p_id, String p_name, Coordinates p_coordinates){
         super(p_id, p_name, p_coordinates);
     };
 

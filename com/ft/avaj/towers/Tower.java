@@ -15,6 +15,7 @@ public class Tower {
 
     public void register(Flyable p_flyable){
         if(!observers.contains((p_flyable))){
+            System.out.println("Registering flyable");
             observers.add(p_flyable);
         }else {
             System.out.println("Observer already registered");
@@ -23,6 +24,7 @@ public class Tower {
 
     public void unregister(Flyable p_flyable){
         if(!observers.contains((p_flyable))){
+            System.out.println("Removing flyable");
             observers.remove(p_flyable);
         }
         else {
@@ -31,6 +33,7 @@ public class Tower {
     };
 
     protected void conditionChanged(){
+        System.out.println("ConditionChanged Tower");
         for(Flyable observer : observers) {
             observer.updateconditions();
         }

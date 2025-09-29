@@ -19,16 +19,15 @@ public class Parser {
 
         if (longitude < 1 || latitude < 1 || height < 1 || height > 100){
             System.out.println("Invalid longitude, latitude or height");
-
-            Coordinates newCords = Coordinates.newCoordinates(
-                longitude,
-                latitude,
-                height
-            );
-                
-                
-            AircraftFactory aircraftFactory = AircraftFactory.getInstance();
-            aircraftFactory.newAircraft(type, name, newCords);
         }
+
+        Coordinates newCords = Coordinates.newCoordinates(
+            longitude,
+            latitude,
+            height
+        );
+            
+        AircraftFactory aircraftFactory = AircraftFactory.getInstance();
+        aircraftFactory.newAircraft(type, name, newCords);
     }
 }
