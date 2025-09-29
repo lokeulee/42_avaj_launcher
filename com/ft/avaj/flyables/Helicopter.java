@@ -7,6 +7,7 @@ import com.ft.avaj.weathers.WeatherProvider;
 public class Helicopter extends Aircraft{
 
     private WeatherProvider provider = WeatherProvider.getInstance();
+    private static String type = "Helicopter";
     public Helicopter(long p_id, String p_name, Coordinates p_coordinates){
         super(p_id, p_name, p_coordinates);
     };
@@ -28,20 +29,24 @@ public class Helicopter extends Aircraft{
     
         switch (currentWeather) {
             case SUN:
-                longitudeChange = 10;  // Longitude increases by 10
-                heightChange = 2;     // Height increases by 2
+                longitudeChange = 10;
+                heightChange = 2;
+                System.out.printf("%s#%s(%d) HHHHHHHHHHOOOOTTT .\n", type, name, id);
                 break;
     
             case RAIN:
-                longitudeChange = 5;   // Longitude increases by 5
+                longitudeChange = 5;
+                System.out.printf("%s#%s(%d) RAAAAAINNNNNNNNN .\n", type, name, id);
                 break;
     
             case FOG:
-                longitudeChange = 1;   // Longitude increases by 1
+                longitudeChange = 1;
+                System.out.printf("%s#%s(%d) FOOOOGGGGGGG .\n", type, name, id);
                 break;
     
             case SNOW:
-                heightChange = -12;    // Height decreases by 12
+                heightChange = -12;
+                System.out.printf("%s#%s(%d) SNOWWWWWWWWW .\n", type, name, id);
                 break;
     
             default:

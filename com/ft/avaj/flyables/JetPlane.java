@@ -7,6 +7,7 @@ import com.ft.avaj.weathers.WeatherProvider;
 public class JetPlane extends Aircraft{
 
     private WeatherProvider provider = WeatherProvider.getInstance();
+    private static String type = "JetPlane";
     public JetPlane(long p_id, String p_name, Coordinates p_coordinates){
         super(p_id, p_name, p_coordinates);
     };
@@ -30,18 +31,22 @@ public class JetPlane extends Aircraft{
             case SUN:
                 latitudeChange = 10;
                 heightChange = 2;
+                System.out.printf("%s#%s(%d) PRAISE THE SUN!! .\n", type, name, id);
                 break;
     
             case RAIN:
                 latitudeChange = 5;
+                System.out.printf("%s#%s(%d) FUCK THE RAIN .\n", type, name, id);
                 break;
     
             case FOG:
                 latitudeChange = 1;
+                System.out.printf("%s#%s(%d) DOESN'T MATTER CAUSE I AM ALREADY BLIND .\n", type, name, id);
                 break;
     
             case SNOW:
                 heightChange = -7;
+                System.out.printf("%s#%s(%d) BRRRRRRRRRRRRRRRRRR .\n", type, name, id);
                 break;
     
             default:

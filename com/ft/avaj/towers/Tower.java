@@ -33,8 +33,9 @@ public class Tower {
     };
 
     protected void conditionChanged(){
-        System.out.println("ConditionChanged Tower");
+        System.out.println("ConditionChanged Tower\n");
         for(Flyable observer : observers) {
+            System.out.println("Loooopy loop\n");
             observer.updateconditions();
         }
     };
