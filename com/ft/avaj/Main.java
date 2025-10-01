@@ -13,7 +13,7 @@ import com.ft.avaj.utils.Parser;
 public class Main {
     public static void main(String[] args) {
         if (args.length == 0) {
-            System.out.println("Please provide a valid file path");
+            System.err.println("Please provide a valid file path");
             return;
         }
 
@@ -24,7 +24,7 @@ public class Main {
             int runTimes = Integer.parseInt(scanner.nextLine());
             
             if (runTimes <= 0) {
-                System.out.println("Invalid run times in file.");
+                System.err.println("Invalid run times in file.");
                 return;
             }
             
@@ -48,11 +48,11 @@ public class Main {
             fileOut.close();
 
         } catch (FileNotFoundException e) {
-            System.out.println("File not found: " + e.getMessage());
+            System.err.println("File not found: " + e.getMessage());
         } catch (NumberFormatException e) {
-            System.out.println("Error parsing the number of simulation runs or aircraft data: " + e.getMessage());
+            System.err.println("Error parsing the number of simulation runs or aircraft data: " + e.getMessage());
         } catch (Exception e) {
-            System.out.println("An unexpected error occurred: " + e.getMessage());
+            System.err.println("An unexpected error occurred: " + e.getMessage());
         }
     }
 }

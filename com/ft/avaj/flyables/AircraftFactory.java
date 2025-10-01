@@ -31,7 +31,7 @@ public class AircraftFactory {
                 return new Baloon(id, p_name, p_coordinates);
             }
             default: {
-                System.out.printf("Invalid Aircraft: %s%n", p_type);
+                System.err.println("Invalid Aircraft: %s" + p_type);
             }
         }
         return null;

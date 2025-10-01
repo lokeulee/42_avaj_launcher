@@ -9,7 +9,7 @@ public class Parser {
         String[] tokens = data.split(" ");
         
         if (tokens.length != 5) {
-            System.out.println("Invalid number of arguments for this line");
+            System.err.println("Invalid number of arguments for this line");
         }
 
         String type = tokens[0];
@@ -19,7 +19,7 @@ public class Parser {
         int height = Integer.parseInt(tokens[4]);
 
         if (longitude < 1 || latitude < 1 || height < 1 || height > 100){
-            System.out.println("Invalid longitude, latitude or height");
+            System.err.println("Invalid longitude, latitude or height");
         }
 
         Coordinates newCords = Coordinates.newCoordinates(

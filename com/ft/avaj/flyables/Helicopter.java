@@ -20,7 +20,7 @@ public class Helicopter extends Aircraft{
         try {
             currentWeather = WeatherEnum.valueOf(currentWeatherString);
         } catch (IllegalArgumentException e) {
-            System.out.println("Unknown weather condition: " + currentWeatherString);
+            System.err.println("Unknown weather condition: " + currentWeatherString);
             return;
         }
     
@@ -50,7 +50,7 @@ public class Helicopter extends Aircraft{
                 break;
     
             default:
-                System.out.println("Unknown weather condition.");
+                System.err.println("Unknown weather condition.");
                 return;
         }
 

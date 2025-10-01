@@ -50,7 +50,7 @@ public class Baloon extends Aircraft{
                 break;
     
             default:
-                System.out.println("Unknown weather condition.");
+                System.err.println("Unknown weather condition.");
                 return;
         }
 
